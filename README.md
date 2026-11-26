@@ -20,6 +20,7 @@ CTFs are listed in the order I played them.
 |  5  | [WATCHLIST CTF 2026](#watchlist-ctf-2026) | Solo | 70 / 213    | 32.9% |         - |
 |  6  | [Huntress CTF 2026](#huntress-ctf-2026)   | Team | 64 / 1,602  |  4.0% | 560 / 561 |
 |  7  | [SpookyCTF 2026](#spookyctf-2026)         | Solo | 57 / 715    |  8.0% |   33 / 42 |
+|  8  | [GlacierCTF 2026](#glacierctf-2026)       | Solo | 145 / 502   | 28.9% |   17 / 31 |
 
 TryHackMe rooms are [just below](#tryhackme).
 
@@ -570,7 +571,7 @@ Rooms with a linked title have a write-up in this repo.
 
 <details>
 <summary>Completed challenges walkthroughs:</summary>
-  
+
 1. [Cap](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Cap/README.md)
 
 </details>
@@ -792,5 +793,66 @@ Played solo as [Pup4s](https://spooky.ctfd.io/teams/721).
 1. [J*b Application](https://github.com/Luki1235512/CTF-write-ups/blob/main/SpookyCTF/web/J*b%20Application/README.md)
 2. [Hemophobia](https://github.com/Luki1235512/CTF-write-ups/blob/main/SpookyCTF/web/Hemophobia/README.md)
 3. [Scopophobia](https://github.com/Luki1235512/CTF-write-ups/blob/main/SpookyCTF/web/Scopophobia/README.md)
+
+</details>
+
+---
+
+## [GlacierCTF 2026](https://play.glacierctf.com/)
+
+Played solo as [Pup4s](https://play.glacierctf.com/teams/373).
+
+<details>
+<summary>Completed challenges walkthroughs:</summary>
+
+### pwn
+
+1. brainrot
+2. brainrot-revenge
+3. ntfs3rot
+4. Glacier Catch
+5. kdream
+6. pocket calculator
+7. Glacier Hologram
+8. printfuck
+
+### misc
+
+1. thin-ice
+2. Sensory Box
+3. Cold Storage
+4. Flagpression
+5. Orbital Privacy Screwer
+6. Dabas Sound
+7. kleak
+
+### crypto
+
+1. Decipher Stage 1
+2. Decipher Stage 2
+3. Twisted Vigenere
+4. More EXP
+5. CSI-HASH
+6. Cold Echo
+7. El Clásico
+
+### web
+
+1. LosVault
+2. Proto Prism
+3. Frozen Query
+4. Team-Check
+
+### osint
+
+1. find me if you can
+2. Flag on the flag
+
+### rev
+
+1. Flagchecker
+2. Frostgate License Manager
+3. mircosoft
+
 
 </details>
