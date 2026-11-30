@@ -175,7 +175,7 @@ Rooms with a linked title have a write-up in this repo.
 139. [Chocolate Factory](https://github.com/Luki1235512/CTF-write-ups/blob/main/TryHackMe/Chocolate%20Factory/README.md)
 140. Sustah
 141. [Cyborg](https://github.com/Luki1235512/CTF-write-ups/blob/main/TryHackMe/Cyborg/README.md)
-142. NahamStore
+142. [NahamStore](https://github.com/Luki1235512/CTF-write-ups/blob/main/TryHackMe/NahamStore/README.md)
 143. [Keldagrim](https://github.com/Luki1235512/CTF-write-ups/blob/main/TryHackMe/Keldagrim/README.md)
 144. Madeye's Castle
 145. Archangel
@@ -819,9 +819,9 @@ Played solo as [Pup4s](https://play.glacierctf.com/teams/373).
 
 ### misc
 
-1. thin-ice
-2. Sensory Box
-3. Cold Storage
+1. [thin-ice](https://github.com/Luki1235512/CTF-write-ups/tree/main/GlacierCTF/misc/thin-ice)
+2. [Sensory Box](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/misc/Sensory%20Box/README.md)
+3. [Cold Storage](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/misc/Cold%20Storage/README.md)
 4. Flagpression
 5. Orbital Privacy Screwer
 6. Dabas Sound
@@ -829,31 +829,31 @@ Played solo as [Pup4s](https://play.glacierctf.com/teams/373).
 
 ### crypto
 
-1. Decipher Stage 1
-2. Decipher Stage 2
-3. Twisted Vigenere
-4. More EXP
-5. CSI-HASH
-6. Cold Echo
+1. [Decipher Stage 1](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/Decipher%20Stage%201/README.md)
+2. [Decipher Stage 2](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/Decipher%20Stage%202/README.md)
+3. [Twisted Vigenere](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/Twisted%20Vigenere/README.md)
+4. [More EXP](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/More%20EXP/README.md)
+5. [CSI-HASH](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/CSI-HASH/README.md)
+6. [Cold Echo](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/crypto/Cold%20Echo/README.md)
 7. El Clásico
 
 ### web
 
-1. LosVault
+1. [LosVault](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/web/LosVault/README.md)
 2. Proto Prism
-3. Frozen Query
-4. Team-Check
+3. [Frozen Query](https://github.com/Luki1235512/CTF-write-ups/tree/main/GlacierCTF/web/Frozen%20Query)
+4. [Team-Check](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/web/Team-Check/README.md)
 
 ### osint
 
 1. find me if you can
-2. Flag on the flag
+2. [Flag on the flag](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/osint/Flag%20on%20the%20flag/README.md)
 
 ### rev
 
-1. Flagchecker
-2. Frostgate License Manager
-3. mircosoft
+1. [Flagchecker](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/rev/Flagchecker/README.md)
+2. [Frostgate License Manager](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/rev/Frostgate%20License%20Manager/README.md)
+3. [mircosoft](https://github.com/Luki1235512/CTF-write-ups/blob/main/GlacierCTF/rev/mircosoft/README.md)
 
 </details>
 
