@@ -21,6 +21,7 @@ CTFs are listed in the order I played them.
 |  6  | [Huntress CTF 2026](#huntress-ctf-2026)   | Team | 64 / 1,602  |  4.0% | 560 / 561 |
 |  7  | [SpookyCTF 2026](#spookyctf-2026)         | Solo | 57 / 715    |  8.0% |   33 / 42 |
 |  8  | [GlacierCTF 2026](#glacierctf-2026)       | Solo | 145 / 502   | 28.9% |   17 / 31 |
+|  9  | [N0v4CTF 2026](#n0v4ctf-2026)             | Solo | 26 / 269    |  9.7% |   47 / 48 |
 
 TryHackMe rooms are [just below](#tryhackme).
 
@@ -854,5 +855,10 @@ Played solo as [Pup4s](https://play.glacierctf.com/teams/373).
 2. Frostgate License Manager
 3. mircosoft
 
-
 </details>
+
+---
+
+## [n0v4CTF 2026](https://n0v4ctf.devs.surf/)
+
+Played solo as Pup4s.
