@@ -51,4 +51,4 @@ There is no `HTB{` string in the output. The binary builds the flag at runtime a
 # s3cr3t_p455_f0r_gh05t5_4nd_gh0ul5
 ```
 
-[SCREEN01]
+<img width="761" height="111" alt="Screenshot from 2026-12-13 11-54-51" src="https://github.com/user-attachments/assets/dca0e8af-8796-426a-85b9-aa080401bfd8" />
