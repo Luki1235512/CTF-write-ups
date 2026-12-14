@@ -55,4 +55,4 @@ curl -s -X POST 'http://TARGET_IP:35470/api/monitor' \
   --data-raw '{"command":"Blip-blop, in a pickle with a hiccup! Shmiggity-shmack"}'
 ```
 
-[SCREEN01]
+<img width="684" height="129" alt="SCREEN01" src="https://github.com/user-attachments/assets/c84909ab-9cc9-4da0-af75-f48592b095c4" />
