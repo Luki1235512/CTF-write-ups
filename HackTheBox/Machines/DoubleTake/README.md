@@ -156,7 +156,7 @@ ls
 cat user.txt
 ```
 
-[SCREEN01]
+<img width="647" height="315" alt="SCREEN01" src="https://github.com/user-attachments/assets/2246f842-7c87-45d4-b63d-e7abd7a440d4" />
 
 ---
 
@@ -287,4 +287,4 @@ ls /root
 cat /root/root.txt
 ```
 
-[SCREEN02]
+<img width="372" height="122" alt="SCREEN02" src="https://github.com/user-attachments/assets/0f0d977c-1043-4c3e-bfaa-4ab0a2c8c331" />
