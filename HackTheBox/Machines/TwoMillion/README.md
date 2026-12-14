@@ -314,7 +314,7 @@ ssh admin@2million.htb
 cat user.txt
 ```
 
-[SCREEN01]
+<img width="309" height="92" alt="SCREEN01" src="https://github.com/user-attachments/assets/f33cbd24-61c8-4c18-a36d-63ad347729d8" />
 
 ---
 
@@ -409,7 +409,7 @@ id
 cat /root/root.txt
 ```
 
-[SCREEN02]
+<img width="625" height="332" alt="SCREEN02" src="https://github.com/user-attachments/assets/2eea6aab-f7ec-4209-8d62-62ec1bf096d9" />
 
 ---
 
