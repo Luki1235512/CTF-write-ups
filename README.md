@@ -571,9 +571,21 @@ Rooms with a linked title have a write-up in this repo.
 Rooms with a linked title have a write-up in this repo.
 
 <details>
-<summary>Completed challenges walkthroughs:</summary>
+<summary>Completed machines walkthroughs:</summary>
 
 1. [Cap](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Cap/README.md)
+2. [TwoMillion](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Machines/TwoMillion/README.md)
+3. [DoubleTake](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Machines/DoubleTake/README.md)
+4. [Connected](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Machines/Connected/README.md)
+
+</details>
+
+<details>
+<summary>Completed challenges walkthroughs:</summary>
+
+1. [SpookyPass](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Challenges/SpookyPass/README.md)
+2. [Flag Command](https://github.com/Luki1235512/CTF-write-ups/blob/main/HackTheBox/Challenges/Flag%20Command/README.md)
+
 
 </details>
 
