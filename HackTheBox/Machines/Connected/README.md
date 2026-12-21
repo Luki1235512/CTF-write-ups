@@ -115,7 +115,7 @@ whoami
 cat user.txt
 ```
 
-[SCREEN01]
+<img width="557" height="248" alt="SCREEN01" src="https://github.com/user-attachments/assets/d3e3a26a-c837-44e7-a542-2d79f0e6eff8" />
 
 ---
 
@@ -288,4 +288,4 @@ echo 1 > /var/spool/asterisk/sysadmin/dahdi_restart
 /tmp/rootbash -p -c 'cat /root/root.txt'
 ```
 
-[SCREEN02]
+<img width="606" height="53" alt="SCREEN02" src="https://github.com/user-attachments/assets/09acbf60-cdac-4885-b797-fed182f5d451" />
